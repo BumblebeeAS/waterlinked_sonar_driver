@@ -30,7 +30,9 @@ On activation the node sets the sonar's acoustics to `acoustics_enabled` and sta
 
 The node is also available as a component, `waterlinked::sonar::ros::WaterlinkedSonarDriver`.
 
-## Topics
+## ROS API
+
+### Published topics
 
 | Topic | Type | Content |
 |---|---|---|
@@ -43,7 +45,7 @@ The node is also available as a component, `waterlinked::sonar::ros::Waterlinked
 
 The `~/` topics use reliable QoS with a depth of 10. Messages are stamped with their receipt time, or with the sonar clock when `time_source` is `device`. With receipt time, the IMU samples of one batch keep their device-time spacing and the newest is stamped with the receipt time. The IMU sits at (-22, -46, -3) mm from the point-cloud origin in `frame_id`; model that offset in the URDF.
 
-## Services
+### Services
 
 | Service | Type | Action |
 |---|---|---|
@@ -51,7 +53,7 @@ The `~/` topics use reliable QoS with a depth of 10. Messages are stamped with t
 | `~/enable_high_frequency` | `std_srvs/SetBool` | `true` = high-frequency, `false` = low-frequency |
 | `~/set_range` | `waterlinked_sonar_driver/SetRange` | set the imaging range, `float64 min, max` in meters |
 
-## Parameters
+### Parameters
 
 Parameters are read-only and applied when the node is configured; change them by restarting the node. The full list, with descriptions and validation, is in [`src/waterlinked_sonar_driver_parameters.yaml`](src/waterlinked_sonar_driver_parameters.yaml).
 
