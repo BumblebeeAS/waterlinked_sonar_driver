@@ -7,7 +7,7 @@
 
 ROS 2 lifecycle driver for the [Water Linked Sonar 3D-15](https://docs.waterlinked.com/sonar-3d/sonar-3d-15-introduction/), built on [waterlinkedsonar](https://github.com/BumblebeeAS/waterlinkedsonar). Supports ROS 2 Humble and Jazzy.
 
-## Setup
+## Installation
 
 From the root of a colcon workspace:
 
@@ -18,7 +18,7 @@ rosdep install --from-paths src --ignore-src -y
 colcon build --packages-up-to waterlinked_sonar_driver
 ```
 
-## Run
+## Usage
 
 ```bash
 ros2 launch waterlinked_sonar_driver sonar.launch.py
